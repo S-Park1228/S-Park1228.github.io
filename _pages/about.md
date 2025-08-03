@@ -10,7 +10,8 @@ redirect_from:
 
 About
 ------
-I am a PhD student in Computing & Data Sciences program at Boston University. My research interest is applications of machine learning. I am exploring the domain area to apply machine learning methodologies.
+I am a PhD student in Computing & Data Sciences program at Boston University, under the supervision of professor Yves Atchadé (<a href="mailto:atchade@bu.edu">atchade@bu.edu</a>
+). My research interests include weather forecasting and analysis by utilizing machine learning, uncertainty quantification and eXplainable AI.
 
 Education
 ------
