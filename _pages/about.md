@@ -10,7 +10,7 @@ redirect_from:
 
 About
 ------
-I am a PhD student in Computing & Data Sciences program at Boston University, under the supervision of professor Yves Atchadé (<a href="mailto:atchade@bu.edu">atchade@bu.edu</a>). My research interests include weather forecasting and analysis by utilizing Extreme Value Theory, Scientific Machine Learning (SciML) and uncertainty quantification.
+I am a PhD student in Computing & Data Sciences program at Boston University, under the supervision of professor Yves Atchadé (<a href="mailto:atchade@bu.edu">atchade@bu.edu</a>). My research interests include statistical post-processing, uncertainty quantification and applications of extreme value thoery.
 
 Education
 ------
